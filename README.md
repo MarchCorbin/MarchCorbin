@@ -1,43 +1,40 @@
-# Corbin March GitHub
+# Corbin March
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MarchCorbin&show_icons=true&theme=highcontrast&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-[![Corbin's GitHub stats](https://github-readme-stats.vercel.app/api?username=MarchCorbin&show_icons=true&theme=highcontrast)](https://github.com/anuraghazra/github-readme-stats)
+Software developer who **ships real products** — not just demos.
 
-# Technologies
-![](https://img.shields.io/badge/JS-JavaScript-informational?style=plastic&logo=javascript&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/HTML-HTML5-informational?style=plastic&logo=html5&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/React-React.js-informational?style=plastic&logo=react&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/RR-ReactRouter-informational?style=plastic&logo=react-router&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/React-Hooks-informational?style=plastic&logo=react&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/React-Native-informational?style=plastic&logo=react&logoColor=yellow&color=black)
+I built and commercially released **[Ultiplay](https://ultiplay.net)**, a Windows desktop media player with multi-window playback, installer/auto-updates on AWS, Stripe licensing, and a public product site.
 
-![](https://img.shields.io/badge/Git-GitHub-informational?style=plastic&logo=github&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/MO-Mocha-informational?style=plastic&logo=mocha&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/RX-Redux-informational?style=plastic&logo=redux&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/EX-Express-informational?style=plastic&logo=express&logoColor=yellow&color=black)
+**Looking for:** software engineering / product engineering roles  
+**Based in:** Littleton, CO · open to remote
 
-![](https://img.shields.io/badge/Vue-Vue.js-informational?style=plastic&logo=vue.js&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/SASS-SASS-informational?style=plastic&logo=sass&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/OOP-Object-Oriented-Programming-informational?style=plastic&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/EXP-Express-informational?style=plastic&logo=express&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/NJ-Node-informational?style=plastic&logo=node.js&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/PS-Postman-informational?style=plastic&logo=postman.js&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/TV-TravisCI-informational?style=plastic&logo=travis-ci&logoColor=yellow&color=black)
-![](https://img.shields.io/badge/SASS-Sass-informational?style=plastic&logo=sass&logoColor=yellow&color=black)
+### Links
 
-# Contact Me
+- Portfolio: [corbinmarch.com](https://www.corbinmarch.com)
+- Ultiplay: [ultiplay.net](https://ultiplay.net)
+- Resume: [PDF](https://www.corbinmarch.com/Corbin_March_Tech_Resume.pdf)
+- LinkedIn: [linkedin.com/in/marchcorbin](https://www.linkedin.com/in/marchcorbin)
+- Email: MarchCorbin@gmail.com
 
-<a href='https://github.com/MarchCorbin'>
-  <img src='http://i.imgur.com/9I6NRUm.png' />
-  GitHub
-</a>
-<br/>
-<a href='https://www.linkedin.com/in/marchcorbin/ target="_blank"'>
-  <img height=15 src='https://image.flaticon.com/icons/png/512/61/61109.png' />
-  LinkedIn
-</a>
-<br/>
-<a href='https://www.corbinmarch.com/#/' target="_blank">
-<img height=15 src='https://www.flaticon.com/svg/vstatic/svg/522/522561.svg?token=exp=1619633019~hmac=7f3f206be5b02eefb97a0ce9187c4d9f' />
-  Portfolio
-</a>
+### Featured work
+
+| Project | What it is | Stack |
+|--------|------------|--------|
+| **[Ultiplay](https://ultiplay.net)** | Commercial multi-window Windows media player (v2.0+) — app, site, payments, updates | Python, FFmpeg/VLC, AWS S3/Lambda, Stripe, Astro, PyInstaller |
+| **[Portfolio](https://www.corbinmarch.com)** | Personal site for tech applications | React, Vite, Netlify |
+| **[Career Day](https://github.com/Career-Day/career-day-fe)** | Mobile-first career exploration app | React, Sass |
+| **[Done With It](https://github.com/MarchCorbin/SellingAppNative)** | Selling-app prototype with auth + messaging | React Native, SecureStore, Formik |
+| **[Who's That Pokémon](https://whosthatpokemongame.netlify.app/)** | Live Pokédex-style game | React, Sass, Netlify |
+
+### Stack
+
+`Python` `JavaScript` `React` `React Native` `Node.js` `AWS` `Stripe` `Vercel` `Astro` `Git` `HTML/CSS/Sass` `Vue.js`
+
+### Current roles
+
+- **Founder / Independent Software Developer** — Ultiplay LLC (2024–Present)
+- **Client Account Specialist** — CS AdvoCare (Oct 2025–Present)
+
+---
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=MarchCorbin&show_icons=true&theme=transparent&hide_border=true&title_color=12352f&icon_color=b85a32&text_color=2c403a)](https://github.com/MarchCorbin)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MarchCorbin&layout=compact&theme=transparent&hide_border=true&title_color=12352f&text_color=2c403a)](https://github.com/MarchCorbin)
