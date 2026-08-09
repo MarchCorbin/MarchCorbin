@@ -33,8 +33,3 @@ I built and commercially released **[Ultiplay](https://ultiplay.net)**, a Window
 
 - **Founder / Independent Software Developer** — Ultiplay LLC (2024–Present)
 - **Client Account Specialist** — CS AdvoCare (Oct 2025–Present)
-
----
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=MarchCorbin&show_icons=true&theme=transparent&hide_border=true&title_color=12352f&icon_color=b85a32&text_color=2c403a)](https://github.com/MarchCorbin)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MarchCorbin&layout=compact&theme=transparent&hide_border=true&title_color=12352f&text_color=2c403a)](https://github.com/MarchCorbin)
