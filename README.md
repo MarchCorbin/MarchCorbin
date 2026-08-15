@@ -20,14 +20,15 @@ I built and commercially released **[Ultiplay](https://ultiplay.net)**, a Window
 | Project | What it is | Stack |
 |--------|------------|--------|
 | **[Ultiplay](https://ultiplay.net)** | Commercial multi-window Windows media player (v2.0+) — app, site, payments, updates | Python, FFmpeg/VLC, AWS S3/Lambda, Stripe, Astro, PyInstaller |
+| **[ShipBrief](https://github.com/MarchCorbin/shipbrief)** | AI release assistant: notes → changelogs, FAQs, streaming product Q&A | Next.js, TypeScript, Prisma, Supabase, OpenAI |
+| **[Ultifile](https://github.com/MarchCorbin/Ultifile)** | Windows file browser with multi-drive search and a usage-aware home screen | Python, PySide6 |
+| **[Ultidraft](https://github.com/MarchCorbin/Ultidraft)** | Listen to a manuscript, capture sentence-anchored notes, export for AI editing | Python, PySide6, edge-tts |
 | **[Portfolio](https://www.corbinmarch.com)** | Personal site for tech applications | React, Vite, Netlify |
-| **[Career Day](https://github.com/Career-Day/career-day-fe)** | Mobile-first career exploration app | React, Sass |
 | **[Done With It](https://github.com/MarchCorbin/SellingAppNative)** | Selling-app prototype with auth + messaging | React Native, SecureStore, Formik |
-| **[Who's That Pokémon](https://whosthatpokemongame.netlify.app/)** | Live Pokédex-style game | React, Sass, Netlify |
 
 ### Stack
 
-`Python` `JavaScript` `React` `React Native` `Node.js` `AWS` `Stripe` `Vercel` `Astro` `Git` `HTML/CSS/Sass` `Vue.js`
+`Python` `TypeScript` `JavaScript` `React` `Next.js` `React Native` `Node.js` `Prisma` `Supabase` `OpenAI` `AWS` `Stripe` `Vercel` `Astro` `Git` `HTML/CSS/Sass` `Vue.js`
 
 ### Current roles
 
